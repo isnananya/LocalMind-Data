@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-04T09:16:33Z",
+  "updatedAt": "2026-12-04T18:14:45Z",
   "devices": 15,
-  "activeToday": 0,
+  "activeToday": 1,
   "versions": [
     {
       "versionCode": 10013,
@@ -84,7 +84,7 @@
     },
     {
       "date": "2026-12-04",
-      "devices": 0
+      "devices": 1
     }
   ],
   "announcements": [
