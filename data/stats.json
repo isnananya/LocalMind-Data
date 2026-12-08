@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T14:06:15Z",
+  "updatedAt": "2026-12-08T03:32:17Z",
   "devices": 15,
   "activeToday": 0,
   "versions": [
@@ -30,10 +30,6 @@
     }
   ],
   "dailyActive": [
-    {
-      "date": "2026-11-24",
-      "devices": 0
-    },
     {
       "date": "2026-11-25",
       "devices": 1
@@ -84,6 +80,10 @@
     },
     {
       "date": "2026-12-07",
+      "devices": 0
+    },
+    {
+      "date": "2026-12-08",
       "devices": 0
     }
   ],
